@@ -1,0 +1,24 @@
+/* styles.css */
+.button {
+    -fx-background-color: #0000aa; /* Default background color */
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-text-fill: white;
+    -fx-background-color: #0000ff; /* Background color on hover */
+    -fx-cursor: hand;
+}
+
+.title{
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.success-message{
+    -fx-text-fill: green;
+}
+
+.error-message{
+    -fx-text-fill: red;
+}
