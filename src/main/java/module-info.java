@@ -7,6 +7,7 @@ module com.soft.demo.onlinejavaclassjavafxproject {
     requires static lombok;
     requires java.sql;
     requires spring.beans;
+    requires spring.security.crypto;
 
     opens com.soft.demo.onlinejavaclassjavafxproject to javafx.fxml;
     exports com.soft.demo.onlinejavaclassjavafxproject;
